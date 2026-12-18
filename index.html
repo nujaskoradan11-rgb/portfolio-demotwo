@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>T. Nather Faahim | Software Developer &amp; Cybersecurity Specialist</title>
+  <meta name="description" content="Portfolio of T. Nather Faahim — Software Developer specializing in React.js, Next.js, MERN stack, and Cybersecurity based in Dubai, UAE." />
+  <meta name="theme-color" content="#0F1C2E" />
+
+  <!-- Fonts: Plus Jakarta Sans, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="bg-navy text-sandal antialiased selection-orange">
+  <!-- Subtle Blueprint Grid Canvas Overlay -->
+  <div class="blueprint-grid-overlay" aria-hidden="true"></div>
+
+  <!-- Continuous Vertical Scroll Progress Rail (Left Margin) -->
+  <aside class="scroll-rail" aria-hidden="true">
+    <div class="scroll-rail__meta">
+      <span class="scroll-rail__tag">Y</span>
+      <span class="scroll-rail__percent" id="scrollPercent">00%</span>
+    </div>
+    <div class="scroll-rail__track">
+      <div class="scroll-rail__fill" id="scrollProgressLine"></div>
+    </div>
+    <div class="scroll-rail__markers">
+      <span data-rail-dot="hero" class="rail-dot is-active" title="Hero"></span>
+      <span data-rail-dot="work" class="rail-dot" title="Selected Work"></span>
+      <span data-rail-dot="about" class="rail-dot" title="About & Services"></span>
+      <span data-rail-dot="experience" class="rail-dot" title="Experience"></span>
+      <span data-rail-dot="contact" class="rail-dot" title="Contact"></span>
+    </div>
+  </aside>
+
+  <!-- 1. Sticky Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-logo" aria-label="Nather Faahim Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <rect x="1.5" y="1.5" width="13" height="13" rx="2" stroke="currentColor" stroke-width="1.3" stroke-dasharray="2.2 1.8"/>
+            <rect x="5" y="5" width="6" height="6" rx="1" fill="#FF6B2B"/>
+          </svg>
+        </span>
+        <span class="brand-name">NATHER FAAHIM<span class="text-orange">.T</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#work" class="nav-link" data-nav-link="work">Work</a>
+        <a href="#about" class="nav-link" data-nav-link="about">About</a>
+        <a href="#experience" class="nav-link" data-nav-link="experience">Experience</a>
+        <a href="#contact" class="nav-link" data-nav-link="contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="xray-toggle" id="xrayToggle" aria-pressed="false" title="Toggle Blueprint Wireframe Overlay (W)">
+          <span class="xray-dot" aria-hidden="true"></span>
+          <span class="xray-label">Wireframe</span>
+        </button>
+
+        <a href="#contact" class="btn btn-orange btn-sm header-cta">
+          <span>Let's Talk</span>
+          <span class="btn-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg class="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <nav class="mobile-drawer__nav" aria-label="Mobile Navigation">
+        <a href="#work" class="mobile-nav-link">01 / Work</a>
+        <a href="#about" class="mobile-nav-link">02 / About</a>
+        <a href="#experience" class="mobile-nav-link">03 / Experience</a>
+        <a href="#contact" class="mobile-nav-link">04 / Contact</a>
+        <a href="#contact" class="btn btn-orange mobile-cta">Let's Talk ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. Hero Section -->
+    <section id="hero" class="section hero-section" data-section="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <!-- Left: Headline, Bio & CTAs -->
+          <div class="hero-copy">
+            <div class="bp-node" data-blueprint data-bp-label="TAG // ROLE-ID" data-bp-delay="60">
+              <div class="bp-wireframe" aria-hidden="true">
+                <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+                <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+                <span class="bp-tag">◇ Text / Role-Label</span>
+                <div class="bp-skeleton bp-skeleton--pill"></div>
+              </div>
+              <div class="bp-content">
+                <div class="eyebrow-row">
+                  <span class="status-pulse" aria-hidden="true"></span>
+                  <span class="mono-label">00 / REACT.JS DEVELOPER · FULL-STACK · CYBERSECURITY</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="bp-node" data-blueprint data-bp-label="H1 // DISPLAY-HEADLINE" data-bp-delay="180">
+              <div class="bp-wireframe" aria-hidden="true">
+                <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+                <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+                <span class="bp-guide bp-guide--h-top"></span>
+                <span class="bp-guide bp-guide--h-bot"></span>
+                <span class="bp-tag">◇ Frame / Display-Title · 72px</span>
+                <div class="bp-skeleton bp-skeleton--h1"></div>
+                <div class="bp-skeleton bp-skeleton--h1 short"></div>
+              </div>
+              <div class="bp-content">
+                <h1 class="hero-title">
+                  I build <span class="text-orange">modern</span>, secure web apps.
+                </h1>
+              </div>
+            </div>
+
+            <div class="bp-node" data-blueprint data-bp-label="P // BIO-SUMMARY" data-bp-delay="300">
+              <div class="bp-wireframe" aria-hidden="true">
+                <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+                <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+                <span class="bp-tag">◇ Text / Summary</span>
+                <div class="bp-skeleton bp-skeleton--line"></div>
+                <div class="bp-skeleton bp-skeleton--line"></div>
+                <div class="bp-skeleton bp-skeleton--line mid"></div>
+              </div>
+              <div class="bp-content">
+                <p class="hero-bio">
+                  I’m <strong>T. Nather Faahim</strong>, a Software Developer based in Dubai, UAE. Designing and developing responsive websites, dynamic web applications, and business management systems with React.js, Next.js, Node.js, Express.js, and MongoDB — backed by cybersecurity &amp; digital forensics discipline.
+                </p>
+              </div>
+            </div>
+
+            <div class="bp-node" data-blueprint data-bp-label="ACTIONS // CTA-GROUP" data-bp-delay="420">
+              <div class="bp-wireframe" aria-hidden="true">
+                <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+                <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+                <span class="bp-tag">◇ Auto-Layout / Horizontal</span>
+                <div class="bp-skeleton-row">
+                  <div class="bp-skeleton bp-skeleton--btn"></div>
+                  <div class="bp-skeleton bp-skeleton--btn"></div>
+                </div>
+              </div>
+              <div class="bp-content">
+                <div class="hero-ctas">
+                  <a href="#work" class="btn btn-orange">
+                    <span>Explore My Work</span>
+                    <span class="btn-arrow" aria-hidden="true">↗</span>
+                  </a>
+                  <a href="./assets/resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                    <span>Download Resume</span>
+                    <span class="btn-arrow" aria-hidden="true">↓</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Circular Profile Image -->
+          <div class="hero-media">
+            <div class="bp-node bp-node--circle" data-blueprint data-bp-label="ELLIPSE // PROFILE-360" data-bp-delay="260">
+              <div class="bp-wireframe bp-wireframe--circle" aria-hidden="true">
+                <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+                <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+                <span class="bp-guide bp-guide--v-center"></span>
+                <span class="bp-guide bp-guide--h-center"></span>
+                <span class="bp-tag">◇ Ellipse / Portrait · 360×360</span>
+                <div class="bp-circle-placeholder">
+                  <svg viewBox="0 0 100 100" class="bp-crosshair">
+                    <circle cx="50" cy="50" r="46" stroke="currentColor" stroke-width="0.8" stroke-dasharray="3 3" fill="none"/>
+                    <line x1="8" y1="8" x2="92" y2="92" stroke="currentColor" stroke-width="0.6" stroke-dasharray="2 3"/>
+                    <line x1="92" y1="8" x2="8" y2="92" stroke="currentColor" stroke-width="0.6" stroke-dasharray="2 3"/>
+                  </svg>
+                </div>
+              </div>
+              <div class="bp-content bp-content--scale">
+                <div class="profile-orbit">
+                  <div class="profile-ring" aria-hidden="true"></div>
+                  <div class="profile-frame">
+                    <img src="./assets/profile.jpeg" alt="T. Nather Faahim — Software Developer and Cybersecurity Specialist" class="profile-img" />
+                  </div>
+                  <div class="profile-badge">
+                    <span class="mono-label">DUBAI, UAE</span>
+                    <span class="badge-divider">·</span>
+                    <span class="text-orange">OPEN TO WORK</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3-Column Stats Strip -->
+        <div class="bp-node hero-stats-wrap" data-blueprint data-bp-label="GRID // 3-COL-METRICS" data-bp-delay="520">
+          <div class="bp-wireframe" aria-hidden="true">
+            <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+            <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+            <span class="bp-tag">◇ Grid / 3 Columns · 24px Gap</span>
+            <div class="bp-skeleton-grid-3">
+              <div class="bp-skeleton bp-skeleton--stat"></div>
+              <div class="bp-skeleton bp-skeleton--stat"></div>
+              <div class="bp-skeleton bp-skeleton--stat"></div>
+            </div>
+          </div>
+          <div class="bp-content">
+            <div class="stats-strip">
+              <div class="stat-item">
+                <span class="stat-value">1+ YR</span>
+                <span class="stat-label">Professional IT Experience at Fraymo Technologies</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value text-orange">8+</span>
+                <span class="stat-label">Full-Stack, POS &amp; Security Systems Engineered</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value">MERN + SOC</span>
+                <span class="stat-label">React, Next.js, Node.js &amp; Blue-Team Defense</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Selected Work Section -->
+    <section id="work" class="section work-section" data-section="work">
+      <div class="container">
+        <div class="bp-node section-head" data-blueprint data-bp-label="HEADER // 01-WORK">
+          <div class="bp-wireframe" aria-hidden="true">
+            <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+            <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+            <span class="bp-guide bp-guide--h-bot"></span>
+            <span class="bp-tag">◇ Section Header / 01</span>
+            <div class="bp-skeleton bp-skeleton--pill"></div>
+            <div class="bp-skeleton bp-skeleton--h2"></div>
+          </div>
+          <div class="bp-content section-head-inner">
+            <div>
+              <span class="mono-section-tag">01 / SELECTED WORK</span>
+              <h2 class="section-title">Selected Works.<br /><span class="text-orange">Engineered Value.</span></h2>
+            </div>
+            <p class="section-intro">
+              Production-oriented web platforms, desktop POS suites, and security research tools — each architected to solve real operational challenges.
+            </p>
+          </div>
+        </div>
+
+        <div class="projects-stack" id="projectsList">
+          <!-- Project 01 -->
+          <article class="bp-node project-card" data-blueprint data-bp-label="CARD // 01-CYBER-SENTINEL" data-project-id="cyber-sentinel">
+            <div class="bp-wireframe" aria-hidden="true">
+              <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+              <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+              <span class="bp-guide bp-guide--v-split"></span>
+              <span class="bp-tag">◇ Component / Showcase-Card-01</span>
+              <div class="bp-card-skeleton">
+                <div class="bp-skeleton bp-skeleton--media"></div>
+                <div class="bp-skeleton-col">
+                  <div class="bp-skeleton bp-skeleton--pill"></div>
+                  <div class="bp-skeleton bp-skeleton--h2"></div>
+                  <div class="bp-skeleton bp-skeleton--line"></div>
+                  <div class="bp-skeleton bp-skeleton--line mid"></div>
+                </div>
+              </div>
+            </div>
+            <div class="bp-content project-card__inner">
+              <div class="project-media">
+                <div class="preview-frame preview-cyber">
+                  <div class="preview-bar">
+                    <span></span><span></span><span></span>
+                    <code>CYBER_SENTINEL // RECON_PIPELINE</code>
+                  </div>
+                  <svg viewBox="0 0 420 240" class="preview-svg" aria-hidden="true">
+                    <rect x="18" y="18" width="384" height="204" rx="8" fill="#0B1523" stroke="rgba(235,217,180,0.16)"/>
+                    <rect x="34" y="34" width="145" height="172" rx="6" fill="#132236" stroke="rgba(255,107,43,0.4)"/>
+                    <text x="48" y="58" fill="#FF6B2B" font-family="JetBrains Mono" font-size="10">ATTACK SURFACE</text>
+                    <rect x="48" y="72" width="116" height="24" rx="4" fill="#0F1C2E"/>
+                    <text x="56" y="88" fill="#EBD9B4" font-family="JetBrains Mono" font-size="9">Subfinder: 42 Hosts</text>
+                    <rect x="48" y="104" width="116" height="24" rx="4" fill="#0F1C2E"/>
+                    <text x="56" y="120" fill="#EBD9B4" font-family="JetBrains Mono" font-size="9">Naabu: 18 Ports</text>
+                    <rect x="48" y="136" width="116" height="24" rx="4" fill="#0F1C2E"/>
+                    <text x="56" y="152" fill="#EBD9B4" font-family="JetBrains Mono" font-size="9">Nuclei: 03 CVEs</text>
+                    <rect x="48" y="168" width="116" height="24" rx="4" fill="rgba(255,107,43,0.18)" stroke="#FF6B2B"/>
+                    <text x="56" y="184" fill="#FF6B2B" font-family="JetBrains Mono" font-size="9">BullMQ // ACTIVE</text>
+                    <rect x="195" y="34" width="192" height="172" rx="6" fill="#070E18" stroke="rgba(235,217,180,0.14)"/>
+                    <text x="209" y="56" fill="#93A8C3" font-family="JetBrains Mono" font-size="9">$ stream --worker redis-01</text>
+                    <text x="209" y="80" fill="#EBD9B4" font-family="JetBrains Mono" font-size="9">[+] Discovered api.target.io</text>
+                    <text x="209" y="100" fill="#EBD9B4" font-family="JetBrains Mono" font-size="9">[+] Nmap SYN scan: 443, 8443</text>
+                    <text x="209" y="120" fill="#FF6B2B" font-family="JetBrains Mono" font-size="9">[!] Template match: medium</text>
+                    <text x="209" y="140" fill="#93A8C3" font-family="JetBrains Mono" font-size="9">[✓] Report stored -&gt; MongoDB</text>
+                    <polyline points="209,186 245,170 282,178 320,154 372,162" fill="none" stroke="#FF6B2B" stroke-width="2"/>
+                    <circle cx="320" cy="154" r="4" fill="#FF6B2B"/>
+                  </svg>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="mono-num">01 //</span>
+                  <span class="mono-cat">CYBERSECURITY / ATTACK SURFACE ANALYSIS</span>
+                </div>
+                <h3 class="project-title">Cyber Sentinel</h3>
+                <p class="project-desc">
+                  Full-stack cybersecurity platform for authorized reconnaissance, vulnerability assessment, and attack surface analysis. Features a React dashboard, Subfinder discovery, Nuclei vulnerability scanning, Nmap/Naabu port scanning, and real-time terminal log streaming via BullMQ &amp; Redis.
+                </p>
+                <div class="project-tags">
+                  <span>React.js</span><span>Node.js</span><span>MongoDB</span><span>BullMQ</span><span>Redis</span><span>Nmap</span><span>Nuclei</span>
+                </div>
+                <div class="project-footer">
+                  <div class="project-metric">
+                    <span class="metric-k">PIPELINE</span>
+                    <span class="metric-v">BullMQ &amp; Real-Time Logs</span>
+                  </div>
+                  <button type="button" class="case-study-link" data-open-case="cyber-sentinel">
+                    <span>Case study</span>
+                    <span aria-hidden="true">↗</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02 (Alternating) -->
+          <article class="bp-node project-card is-reversed" data-blueprint data-bp-label="CARD // 02-POS-SUITE" data-project-id="pos-suite">
+            <div class="bp-wireframe" aria-hidden="true">
+              <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+              <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+              <span class="bp-guide bp-guide--v-split"></span>
+              <span class="bp-tag">◇ Component / Showcase-Card-02</span>
+              <div class="bp-card-skeleton">
+                <div class="bp-skeleton bp-skeleton--media"></div>
+                <div class="bp-skeleton-col">
+                  <div class="bp-skeleton bp-skeleton--pill"></div>
+                  <div class="bp-skeleton bp-skeleton--h2"></div>
+                  <div class="bp-skeleton bp-skeleton--line"></div>
+                  <div class="bp-skeleton bp-skeleton--line mid"></div>
+                </div>
+              </div>
+            </div>
+            <div class="bp-content project-card__inner">
+              <div class="project-media">
+                <div class="preview-frame">
+                  <div class="preview-bar">
+                    <span></span><span></span><span></span>
+                    <code>POS_SUITE // ELECTRON + SERIAL</code>
+                  </div>
+                  <svg viewBox="0 0 420 240" class="preview-svg" aria-hidden="true">
+                    <rect x="18" y="18" width="384" height="204" rx="8" fill="#0B1523" stroke="rgba(235,217,180,0.16)"/>
+                    <rect x="34" y="34" width="224" height="172" rx="6" fill="#132236" stroke="rgba(235,217,180,0.15)"/>
+                    <text x="48" y="56" fill="#EBD9B4" font-family="Plus Jakarta Sans" font-weight="700" font-size="11">RETAIL BILLING #INV-4092</text>
+                    <rect x="48" y="70" width="196" height="26" rx="4" fill="#0F1C2E"/>
+                    <text x="58" y="87" fill="#EBD9B4" font-family="JetBrains Mono" font-size="9">Scale RS-232: 1.450 kg</text>
+                    <rect x="48" y="104" width="196" height="26" rx="4" fill="#0F1C2E"/>
+                    <text x="58" y="121" fill="#EBD9B4" font-family="JetBrains Mono" font-size="9">GST 5% + Split Payment</text>
+                    <rect x="48" y="138" width="92" height="28" rx="4" fill="#FF6B2B"/>
+                    <text x="64" y="156" fill="#070E18" font-family="JetBrains Mono" font-weight="600" font-size="9">PRINT ESC/POS</text>
+                    <rect x="148" y="138" width="96" height="28" rx="4" fill="#0F1C2E" stroke="#EBD9B4"/>
+                    <text x="164" y="156" fill="#EBD9B4" font-family="JetBrains Mono" font-size="9">HOLD BILL</text>
+                    <rect x="274" y="34" width="112" height="172" rx="6" fill="#EBD9B4"/>
+                    <text x="292" y="58" fill="#0F1C2E" font-family="JetBrains Mono" font-weight="600" font-size="9">UPI QR PAY</text>
+                    <rect x="294" y="72" width="72" height="72" rx="4" fill="#0F1C2E"/>
+                    <rect x="304" y="82" width="18" height="18" fill="#EBD9B4"/>
+                    <rect x="338" y="82" width="18" height="18" fill="#EBD9B4"/>
+                    <rect x="304" y="116" width="18" height="18" fill="#EBD9B4"/>
+                    <rect x="328" y="110" width="28" height="24" fill="#FF6B2B"/>
+                    <text x="292" y="166" fill="#0F1C2E" font-family="JetBrains Mono" font-size="9">TOTAL: ₹2,480</text>
+                    <text x="292" y="186" fill="#FF6B2B" font-family="JetBrains Mono" font-weight="600" font-size="9">PAID · READY</text>
+                  </svg>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="mono-num">02 //</span>
+                  <span class="mono-cat">ENTERPRISE / RETAIL DESKTOP &amp; WEB</span>
+                </div>
+                <h3 class="project-title">POS &amp; Business Suite</h3>
+                <p class="project-desc">
+                  Retail POS application for sales, billing, inventory, products, categories, customers, and invoice management. Includes GST calculations, discounts, split &amp; UPI QR payments, bill hold/resume, thermal ESC/POS printing, RS-232 weighing-scale integration, and Electron desktop support.
+                </p>
+                <div class="project-tags">
+                  <span>React.js</span><span>Node.js</span><span>MongoDB</span><span>Electron.js</span><span>RS-232 Serial</span><span>ESC/POS</span>
+                </div>
+                <div class="project-footer">
+                  <div class="project-metric">
+                    <span class="metric-k">HARDWARE</span>
+                    <span class="metric-v">RS-232 Scale &amp; Thermal Print</span>
+                  </div>
+                  <button type="button" class="case-study-link" data-open-case="pos-suite">
+                    <span>Case study</span>
+                    <span aria-hidden="true">↗</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 03 -->
+          <article class="bp-node project-card" data-blueprint data-bp-label="CARD // 03-MARKOV-SECURITY" data-project-id="markov-tool">
+            <div class="bp-wireframe" aria-hidden="true">
+              <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+              <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+              <span class="bp-guide bp-guide--v-split"></span>
+              <span class="bp-tag">◇ Component / Showcase-Card-03</span>
+              <div class="bp-card-skeleton">
+                <div class="bp-skeleton bp-skeleton--media"></div>
+                <div class="bp-skeleton-col">
+                  <div class="bp-skeleton bp-skeleton--pill"></div>
+                  <div class="bp-skeleton bp-skeleton--h2"></div>
+                  <div class="bp-skeleton bp-skeleton--line"></div>
+                  <div class="bp-skeleton bp-skeleton--line mid"></div>
+                </div>
+              </div>
+            </div>
+            <div class="bp-content project-card__inner">
+              <div class="project-media">
+                <div class="preview-frame">
+                  <div class="preview-bar">
+                    <span></span><span></span><span></span>
+                    <code>MARKOV_3GRAM // SECURITY_LAB</code>
+                  </div>
+                  <svg viewBox="0 0 420 240" class="preview-svg" aria-hidden="true">
+                    <rect x="18" y="18" width="384" height="204" rx="8" fill="#0B1523" stroke="rgba(235,217,180,0.16)"/>
+                    <text x="38" y="48" fill="#FF6B2B" font-family="JetBrains Mono" font-size="10">3-GRAM MARKOV TRANSITION GRAPH</text>
+                    <line x1="95" y1="115" x2="205" y2="75" stroke="rgba(235,217,180,0.4)" stroke-width="1.5"/>
+                    <line x1="95" y1="115" x2="205" y2="155" stroke="#FF6B2B" stroke-width="2"/>
+                    <line x1="205" y1="75" x2="325" y2="115" stroke="rgba(235,217,180,0.4)" stroke-width="1.5"/>
+                    <line x1="205" y1="155" x2="325" y2="115" stroke="#FF6B2B" stroke-width="2"/>
+                    <circle cx="95" cy="115" r="24" fill="#0F1C2E" stroke="#EBD9B4" stroke-width="1.5"/>
+                    <text x="80" y="119" fill="#EBD9B4" font-family="JetBrains Mono" font-size="10">P(c₁)</text>
+                    <circle cx="205" cy="75" r="22" fill="#132236" stroke="rgba(235,217,180,0.5)"/>
+                    <text x="190" y="79" fill="#EBD9B4" font-family="JetBrains Mono" font-size="10">c₂|c₁</text>
+                    <circle cx="205" cy="155" r="24" fill="#FF6B2B"/>
+                    <text x="187" y="159" fill="#070E18" font-family="JetBrains Mono" font-weight="700" font-size="10">0.84</text>
+                    <circle cx="325" cy="115" r="26" fill="#0F1C2E" stroke="#FF6B2B" stroke-width="2"/>
+                    <text x="303" y="119" fill="#EBD9B4" font-family="JetBrains Mono" font-size="9">SSH/FTP</text>
+                    <rect x="38" y="184" width="344" height="22" rx="4" fill="#070E18"/>
+                    <text x="50" y="198" fill="#93A8C3" font-family="JetBrains Mono" font-size="9">THREADS: 16 · PROTOCOL: FTP / SSH / HTTP · ISOLATED LAB</text>
+                  </svg>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="mono-num">03 //</span>
+                  <span class="mono-cat">ETHICAL HACKING / SECURITY LAB</span>
+                </div>
+                <h3 class="project-title">AI-Powered Brute-force Tool</h3>
+                <p class="project-desc">
+                  Python-based security research tool exploring predictive password generation using a 3-gram Markov model. Demonstrates concurrent multithreading, raw network sockets, and password-strength testing within an authorized, isolated security lab.
+                </p>
+                <div class="project-tags">
+                  <span>Python</span><span>3-Gram Markov</span><span>Sockets</span><span>Multithreading</span><span>FTP / SSH / HTTP</span>
+                </div>
+                <div class="project-footer">
+                  <div class="project-metric">
+                    <span class="metric-k">MODEL</span>
+                    <span class="metric-v">3-Gram Markov Chains</span>
+                  </div>
+                  <button type="button" class="case-study-link" data-open-case="markov-tool">
+                    <span>Case study</span>
+                    <span aria-hidden="true">↗</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 04 -->
+          <article class="bp-node project-card is-reversed" data-blueprint data-bp-label="CARD // 04-OWASP-MERN" data-project-id="owasp-platform">
+            <div class="bp-wireframe" aria-hidden="true">
+              <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+              <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+              <span class="bp-guide bp-guide--v-split"></span>
+              <span class="bp-tag">◇ Component / Showcase-Card-04</span>
+              <div class="bp-card-skeleton">
+                <div class="bp-skeleton bp-skeleton--media"></div>
+                <div class="bp-skeleton-col">
+                  <div class="bp-skeleton bp-skeleton--pill"></div>
+                  <div class="bp-skeleton bp-skeleton--h2"></div>
+                  <div class="bp-skeleton bp-skeleton--line"></div>
+                  <div class="bp-skeleton bp-skeleton--line mid"></div>
+                </div>
+              </div>
+            </div>
+            <div class="bp-content project-card__inner">
+              <div class="project-media">
+                <div class="preview-frame">
+                  <div class="preview-bar">
+                    <span></span><span></span><span></span>
+                    <code>OWASP_MERN // RBAC + JWT</code>
+                  </div>
+                  <svg viewBox="0 0 420 240" class="preview-svg" aria-hidden="true">
+                    <rect x="18" y="18" width="384" height="204" rx="8" fill="#0B1523" stroke="rgba(235,217,180,0.16)"/>
+                    <path d="M210 38 L270 60 V112 C270 152 242 182 210 198 C178 182 150 152 150 112 V60 Z" fill="#132236" stroke="#FF6B2B" stroke-width="2"/>
+                    <path d="M192 115 L205 128 L232 98" fill="none" stroke="#EBD9B4" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <rect x="34" y="54" width="96" height="30" rx="4" fill="#0F1C2E"/>
+                    <text x="45" y="73" fill="#EBD9B4" font-family="JetBrains Mono" font-size="9">JWT Verify ✓</text>
+                    <rect x="34" y="98" width="96" height="30" rx="4" fill="#0F1C2E"/>
+                    <text x="45" y="117" fill="#EBD9B4" font-family="JetBrains Mono" font-size="9">XSS Sanitized</text>
+                    <rect x="34" y="142" width="96" height="30" rx="4" fill="#0F1C2E"/>
+                    <text x="45" y="161" fill="#EBD9B4" font-family="JetBrains Mono" font-size="9">CSRF Guard</text>
+                    <rect x="290" y="54" width="96" height="30" rx="4" fill="#0F1C2E"/>
+                    <text x="302" y="73" fill="#FF6B2B" font-family="JetBrains Mono" font-size="9">RBAC Policy</text>
+                    <rect x="290" y="98" width="96" height="30" rx="4" fill="#0F1C2E"/>
+                    <text x="302" y="117" fill="#EBD9B4" font-family="JetBrains Mono" font-size="9">Query Safe</text>
+                    <rect x="290" y="142" width="96" height="30" rx="4" fill="#0F1C2E"/>
+                    <text x="302" y="161" fill="#EBD9B4" font-family="JetBrains Mono" font-size="9">OWASP Top 10</text>
+                  </svg>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="mono-num">04 //</span>
+                  <span class="mono-cat">FULL-STACK / SECURE MERN APPLICATION</span>
+                </div>
+                <h3 class="project-title">OWASP-Hardened Web Platform</h3>
+                <p class="project-desc">
+                  Secure full-stack web application built around reusable React components, hardened REST APIs, JWT authentication, and role-based access control. Emphasizes strict input validation, XSS prevention, safe database queries, and CSRF protections.
+                </p>
+                <div class="project-tags">
+                  <span>React.js</span><span>Tailwind CSS</span><span>Express.js</span><span>MongoDB</span><span>JWT Auth</span><span>OWASP Top 10</span>
+                </div>
+                <div class="project-footer">
+                  <div class="project-metric">
+                    <span class="metric-k">SECURITY</span>
+                    <span class="metric-v">JWT RBAC &amp; OWASP</span>
+                  </div>
+                  <button type="button" class="case-study-link" data-open-case="owasp-platform">
+                    <span>Case study</span>
+                    <span aria-hidden="true">↗</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Compact Grid for Projects 05 - 08 -->
+          <div class="projects-subgrid">
+            <!-- Project 05 -->
+            <article class="bp-node project-mini" data-blueprint data-bp-label="CARD // 05-MOBILESHOP" data-project-id="mobileshop-pos">
+              <div class="bp-wireframe" aria-hidden="true">
+                <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+                <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+                <span class="bp-tag">◇ Card / 05-MobileShop</span>
+                <div class="bp-skeleton bp-skeleton--pill"></div>
+                <div class="bp-skeleton bp-skeleton--h2"></div>
+                <div class="bp-skeleton bp-skeleton--line"></div>
+              </div>
+              <div class="bp-content project-mini__inner">
+                <div class="project-meta">
+                  <span class="mono-num">05 //</span>
+                  <span class="mono-cat">RETAIL / MOBILE STORE</span>
+                </div>
+                <h3 class="project-title-sm">MobileShop POS</h3>
+                <p class="project-desc-sm">
+                  Mobile shop management system organizing product catalogs, customer records, sales transactions, billing, invoices, and inventory tracking.
+                </p>
+                <div class="project-tags">
+                  <span>React.js</span><span>Express.js</span><span>MongoDB</span><span>REST API</span>
+                </div>
+                <div class="project-footer">
+                  <span class="mono-label">GITHUB REPO AVAILABLE</span>
+                  <button type="button" class="case-study-link" data-open-case="mobileshop-pos">
+                    <span>Case study</span>
+                    <span aria-hidden="true">↗</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 06 -->
+            <article class="bp-node project-mini" data-blueprint data-bp-label="CARD // 06-DANCE-STUDIO" data-project-id="dance-studio">
+              <div class="bp-wireframe" aria-hidden="true">
+                <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+                <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+                <span class="bp-tag">◇ Card / 06-DanceStudio</span>
+                <div class="bp-skeleton bp-skeleton--pill"></div>
+                <div class="bp-skeleton bp-skeleton--h2"></div>
+                <div class="bp-skeleton bp-skeleton--line"></div>
+              </div>
+              <div class="bp-content project-mini__inner">
+                <div class="project-meta">
+                  <span class="mono-num">06 //</span>
+                  <span class="mono-cat">BUSINESS / BOOKING</span>
+                </div>
+                <h3 class="project-title-sm">Dance Studio Management</h3>
+                <p class="project-desc-sm">
+                  Web application for managing class schedules, student records, instructor profiles, registrations, and booking workflows in one interface.
+                </p>
+                <div class="project-tags">
+                  <span>React.js</span><span>Tailwind CSS</span><span>Node.js</span><span>MongoDB</span>
+                </div>
+                <div class="project-footer">
+                  <span class="mono-label">SCHEDULING &amp; BOOKING</span>
+                  <button type="button" class="case-study-link" data-open-case="dance-studio">
+                    <span>Case study</span>
+                    <span aria-hidden="true">↗</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 07 -->
+            <article class="bp-node project-mini" data-blueprint data-bp-label="CARD // 07-DOCTOR-ADMIN" data-project-id="doctor-admin">
+              <div class="bp-wireframe" aria-hidden="true">
+                <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+                <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+                <span class="bp-tag">◇ Card / 07-DoctorAdmin</span>
+                <div class="bp-skeleton bp-skeleton--pill"></div>
+                <div class="bp-skeleton bp-skeleton--h2"></div>
+                <div class="bp-skeleton bp-skeleton--line"></div>
+              </div>
+              <div class="bp-content project-mini__inner">
+                <div class="project-meta">
+                  <span class="mono-num">07 //</span>
+                  <span class="mono-cat">HEALTHCARE / ADMIN</span>
+                </div>
+                <h3 class="project-title-sm">Doctor Booking Admin</h3>
+                <p class="project-desc-sm">
+                  Healthcare administration interface for doctor profiles, appointment slots, patient records, and real-time booking status powered by Firebase.
+                </p>
+                <div class="project-tags">
+                  <span>React.js</span><span>Firebase</span><span>Firestore</span><span>Auth</span>
+                </div>
+                <div class="project-footer">
+                  <span class="mono-label">REALTIME FIRESTORE</span>
+                  <button type="button" class="case-study-link" data-open-case="doctor-admin">
+                    <span>Case study</span>
+                    <span aria-hidden="true">↗</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 08 -->
+            <article class="bp-node project-mini" data-blueprint data-bp-label="CARD // 08-MERCHANT-PORTAL" data-project-id="merchant-portal">
+              <div class="bp-wireframe" aria-hidden="true">
+                <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+                <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+                <span class="bp-tag">◇ Card / 08-Merchant</span>
+                <div class="bp-skeleton bp-skeleton--pill"></div>
+                <div class="bp-skeleton bp-skeleton--h2"></div>
+                <div class="bp-skeleton bp-skeleton--line"></div>
+              </div>
+              <div class="bp-content project-mini__inner">
+                <div class="project-meta">
+                  <span class="mono-num">08 //</span>
+                  <span class="mono-cat">FINTECH / OPERATIONS</span>
+                </div>
+                <h3 class="project-title-sm">Merchant Management Portal</h3>
+                <p class="project-desc-sm">
+                  Merchant operations portal for business profiles, transaction monitoring, account details, and modular administrative dashboards.
+                </p>
+                <div class="project-tags">
+                  <span>React.js</span><span>Next.js</span><span>Node.js</span><span>MongoDB</span>
+                </div>
+                <div class="project-footer">
+                  <span class="mono-label">MODULAR DASHBOARD UI</span>
+                  <button type="button" class="case-study-link" data-open-case="merchant-portal">
+                    <span>Case study</span>
+                    <span aria-hidden="true">↗</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. About & Services Section -->
+    <section id="about" class="section about-section" data-section="about">
+      <div class="container">
+        <div class="bp-node section-head" data-blueprint data-bp-label="HEADER // 02-ABOUT">
+          <div class="bp-wireframe" aria-hidden="true">
+            <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+            <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+            <span class="bp-tag">◇ Section Header / 02</span>
+            <div class="bp-skeleton bp-skeleton--pill"></div>
+            <div class="bp-skeleton bp-skeleton--h2"></div>
+          </div>
+          <div class="bp-content">
+            <span class="mono-section-tag">02 / ABOUT &amp; SERVICES</span>
+          </div>
+        </div>
+
+        <!-- Split Column: Bold Statement Left, Bio & Tool Badges Right -->
+        <div class="about-split">
+          <div class="bp-node about-statement-col" data-blueprint data-bp-label="TEXT // MANIFESTO">
+            <div class="bp-wireframe" aria-hidden="true">
+              <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+              <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+              <span class="bp-guide bp-guide--h-bot"></span>
+              <span class="bp-tag">◇ Frame / Split-Left</span>
+              <div class="bp-skeleton bp-skeleton--h1"></div>
+              <div class="bp-skeleton bp-skeleton--h1 short"></div>
+            </div>
+            <div class="bp-content">
+              <h2 class="about-headline">
+                Code with purpose.<br />
+                <span class="text-orange">Secure by design.</span>
+              </h2>
+              <p class="about-subnote">
+                Ideas into interfaces. Code into experience — engineered for clarity, reliability, and defense-in-depth.
+              </p>
+              <div class="about-location-pill">
+                <span class="status-pulse" aria-hidden="true"></span>
+                <span>MIRDIF, DUBAI, UAE · OPEN TO OPPORTUNITIES</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bp-node about-bio-col" data-blueprint data-bp-label="TEXT // BIO-AND-STACK">
+            <div class="bp-wireframe" aria-hidden="true">
+              <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+              <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+              <span class="bp-tag">◇ Frame / Split-Right</span>
+              <div class="bp-skeleton bp-skeleton--line"></div>
+              <div class="bp-skeleton bp-skeleton--line"></div>
+              <div class="bp-skeleton bp-skeleton--line mid"></div>
+              <div class="bp-skeleton-row" style="margin-top:16px">
+                <div class="bp-skeleton bp-skeleton--pill"></div>
+                <div class="bp-skeleton bp-skeleton--pill"></div>
+                <div class="bp-skeleton bp-skeleton--pill"></div>
+              </div>
+            </div>
+            <div class="bp-content">
+              <p class="about-paragraph">
+                I'm <strong>T. Nather Faahim</strong>, a Software Developer specializing in React.js and modern web development. With around one year of professional IT experience, I build responsive websites, interactive user interfaces, and full-stack business applications.
+              </p>
+              <p class="about-paragraph">
+                Holding a BCA in Cloud Technology &amp; Information Security (CGPA 8.2, VELS University) alongside GUVI cybersecurity certifications, I bridge full-stack engineering with application security, SIEM monitoring, and digital forensics.
+              </p>
+
+              <div class="tools-block">
+                <span class="mono-label">CORE TOOLKIT &amp; TECHNOLOGIES</span>
+                <div class="tool-badges">
+                  <span class="tool-badge">React.js</span>
+                  <span class="tool-badge">Next.js</span>
+                  <span class="tool-badge">TypeScript</span>
+                  <span class="tool-badge">JavaScript</span>
+                  <span class="tool-badge">Tailwind CSS</span>
+                  <span class="tool-badge">Node.js</span>
+                  <span class="tool-badge">Express.js</span>
+                  <span class="tool-badge">MongoDB</span>
+                  <span class="tool-badge">Splunk</span>
+                  <span class="tool-badge">Microsoft Sentinel</span>
+                  <span class="tool-badge">Wireshark</span>
+                  <span class="tool-badge">Nmap / Nuclei</span>
+                  <span class="tool-badge">FTK Imager</span>
+                  <span class="tool-badge">Autopsy</span>
+                  <span class="tool-badge">OWASP Top 10</span>
+                  <span class="tool-badge">Git / GitHub</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- "How I can help" Services Grid -->
+        <div class="services-wrap">
+          <div class="bp-node services-header" data-blueprint data-bp-label="HEADING // SERVICES">
+            <div class="bp-wireframe" aria-hidden="true">
+              <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+              <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+              <span class="bp-tag">◇ Subheading / Capabilities</span>
+              <div class="bp-skeleton bp-skeleton--h2"></div>
+            </div>
+            <div class="bp-content services-header-inner">
+              <h3 class="services-title">How I can help</h3>
+              <span class="mono-label">SOFTWARE ENGINEERING // CYBER DEFENSE</span>
+            </div>
+          </div>
+
+          <div class="services-grid">
+            <article class="bp-node service-card" data-blueprint data-bp-label="SERVICE // 01-FULLSTACK">
+              <div class="bp-wireframe" aria-hidden="true">
+                <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+                <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+                <span class="bp-tag">◇ Service / 01</span>
+                <div class="bp-skeleton bp-skeleton--h2"></div>
+                <div class="bp-skeleton bp-skeleton--line"></div>
+              </div>
+              <div class="bp-content">
+                <div class="service-top">
+                  <span class="mono-cat">SOFTWARE ENGINEERING</span>
+                  <span class="service-chip">MERN STACK</span>
+                </div>
+                <h4 class="service-name">Full-Stack Web Development</h4>
+                <p class="service-desc">
+                  Building responsive, production-oriented web apps with reusable React &amp; Next.js components, business dashboards, POS platforms, and modern frontend architecture.
+                </p>
+              </div>
+            </article>
+
+            <article class="bp-node service-card" data-blueprint data-bp-label="SERVICE // 02-CYBER-SOC">
+              <div class="bp-wireframe" aria-hidden="true">
+                <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+                <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+                <span class="bp-tag">◇ Service / 02</span>
+                <div class="bp-skeleton bp-skeleton--h2"></div>
+                <div class="bp-skeleton bp-skeleton--line"></div>
+              </div>
+              <div class="bp-content">
+                <div class="service-top">
+                  <span class="mono-cat">THREAT DETECTION</span>
+                  <span class="service-chip">BLUE TEAM</span>
+                </div>
+                <h4 class="service-name">Cybersecurity &amp; SOC Analysis</h4>
+                <p class="service-desc">
+                  Practical blue-team workflows in SIEM monitoring (Splunk, Microsoft Sentinel), log analysis, Wireshark packet inspection, vulnerability scanning, and OWASP hardening.
+                </p>
+              </div>
+            </article>
+
+            <article class="bp-node service-card" data-blueprint data-bp-label="SERVICE // 03-DFIR">
+              <div class="bp-wireframe" aria-hidden="true">
+                <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+                <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+                <span class="bp-tag">◇ Service / 03</span>
+                <div class="bp-skeleton bp-skeleton--h2"></div>
+                <div class="bp-skeleton bp-skeleton--line"></div>
+              </div>
+              <div class="bp-content">
+                <div class="service-top">
+                  <span class="mono-cat">INCIDENT INVESTIGATION</span>
+                  <span class="service-chip">DFIR TOOLKIT</span>
+                </div>
+                <h4 class="service-name">Digital Forensics &amp; DFIR</h4>
+                <p class="service-desc">
+                  Digital evidence acquisition, disk imaging with FTK Imager &amp; Autopsy, memory forensics, forensic artifact examination, and incident timeline reconstruction.
+                </p>
+              </div>
+            </article>
+
+            <article class="bp-node service-card" data-blueprint data-bp-label="SERVICE // 04-BACKEND">
+              <div class="bp-wireframe" aria-hidden="true">
+                <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+                <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+                <span class="bp-tag">◇ Service / 04</span>
+                <div class="bp-skeleton bp-skeleton--h2"></div>
+                <div class="bp-skeleton bp-skeleton--line"></div>
+              </div>
+              <div class="bp-content">
+                <div class="service-top">
+                  <span class="mono-cat">SERVER-SIDE ENGINEERING</span>
+                  <span class="service-chip">API &amp; DATABASES</span>
+                </div>
+                <h4 class="service-name">Backend APIs &amp; Databases</h4>
+                <p class="service-desc">
+                  Designing scalable Node.js &amp; Express.js REST APIs, MongoDB/Mongoose data models, JWT role-based authentication, and seamless frontend-backend integration.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Experience & Credentials Section -->
+    <section id="experience" class="section experience-section" data-section="experience">
+      <div class="container">
+        <div class="bp-node section-head" data-blueprint data-bp-label="HEADER // 03-EXPERIENCE">
+          <div class="bp-wireframe" aria-hidden="true">
+            <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+            <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+            <span class="bp-tag">◇ Section Header / 03</span>
+            <div class="bp-skeleton bp-skeleton--pill"></div>
+            <div class="bp-skeleton bp-skeleton--h2"></div>
+          </div>
+          <div class="bp-content section-head-inner">
+            <div>
+              <span class="mono-section-tag">03 / EXPERIENCE &amp; CREDENTIALS</span>
+              <h2 class="section-title">Experience.<br /><span class="text-orange">Education. Growth.</span></h2>
+            </div>
+            <p class="section-intro">
+              My career journey across software development, business applications, cloud computing, and cybersecurity.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-list">
+          <article class="bp-node timeline-item" data-blueprint data-bp-label="ROW // 01-FRAYMO-DEV">
+            <div class="bp-wireframe" aria-hidden="true">
+              <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+              <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+              <span class="bp-tag">◇ Timeline / 01</span>
+              <div class="bp-skeleton bp-skeleton--line"></div>
+              <div class="bp-skeleton bp-skeleton--line mid"></div>
+            </div>
+            <div class="bp-content timeline-item__inner">
+              <div class="timeline-date">
+                <span class="mono-label">JUN 2025 – MAY 2026</span>
+                <span class="timeline-type">EXPERIENCE</span>
+              </div>
+              <div class="timeline-body">
+                <h3 class="timeline-role">Software Developer</h3>
+                <span class="timeline-org">FRAYMO TECHNOLOGIES</span>
+                <p class="timeline-desc">
+                  Developed business-oriented web applications using React.js, Tailwind CSS, Node.js, Express.js, and MongoDB. Built reusable UI components, REST API integrations, database-driven features, and billing/business management workflows.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="bp-node timeline-item" data-blueprint data-bp-label="ROW // 02-FRAYMO-INTERN">
+            <div class="bp-wireframe" aria-hidden="true">
+              <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+              <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+              <span class="bp-tag">◇ Timeline / 02</span>
+              <div class="bp-skeleton bp-skeleton--line"></div>
+              <div class="bp-skeleton bp-skeleton--line mid"></div>
+            </div>
+            <div class="bp-content timeline-item__inner">
+              <div class="timeline-date">
+                <span class="mono-label">FEB 2025 – MAY 2025</span>
+                <span class="timeline-type">EXPERIENCE</span>
+              </div>
+              <div class="timeline-body">
+                <h3 class="timeline-role">Frontend Developer Intern</h3>
+                <span class="timeline-org">FRAYMO TECHNOLOGIES</span>
+                <p class="timeline-desc">
+                  Built responsive user interfaces using React.js and Tailwind CSS. Integrated REST APIs, implemented interactive components with React Hooks, and collaborated on frontend usability and screen consistency.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="bp-node timeline-item" data-blueprint data-bp-label="ROW // 03-VELS-BCA">
+            <div class="bp-wireframe" aria-hidden="true">
+              <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+              <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+              <span class="bp-tag">◇ Timeline / 03</span>
+              <div class="bp-skeleton bp-skeleton--line"></div>
+              <div class="bp-skeleton bp-skeleton--line mid"></div>
+            </div>
+            <div class="bp-content timeline-item__inner">
+              <div class="timeline-date">
+                <span class="mono-label">2022 – 2025</span>
+                <span class="timeline-type">EDUCATION</span>
+              </div>
+              <div class="timeline-body">
+                <h3 class="timeline-role">BCA — Cloud Technology &amp; Information Security</h3>
+                <span class="timeline-org">VELS UNIVERSITY · CGPA 8.2</span>
+                <p class="timeline-desc">
+                  Completed undergraduate studies focusing on computing, cloud technology, networking, and information security — establishing a strong foundation for software engineering and digital investigation.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="bp-node timeline-item" data-blueprint data-bp-label="ROW // 04-GUVI-CERTS">
+            <div class="bp-wireframe" aria-hidden="true">
+              <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+              <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+              <span class="bp-tag">◇ Timeline / 04</span>
+              <div class="bp-skeleton bp-skeleton--line"></div>
+              <div class="bp-skeleton bp-skeleton--line mid"></div>
+            </div>
+            <div class="bp-content timeline-item__inner">
+              <div class="timeline-date">
+                <span class="mono-label">CERTIFICATIONS</span>
+                <span class="timeline-type">CERTIFICATION</span>
+              </div>
+              <div class="timeline-body">
+                <h3 class="timeline-role">Cybersecurity &amp; Ethical Hacking</h3>
+                <span class="timeline-org">GUVI</span>
+                <p class="timeline-desc">
+                  Cybersecurity training and credentials covering ethical hacking, application security, mobile security, and threat defense workflows.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="bp-node timeline-item" data-blueprint data-bp-label="ROW // 05-ANJUMAN">
+            <div class="bp-wireframe" aria-hidden="true">
+              <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+              <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+              <span class="bp-tag">◇ Timeline / 05</span>
+              <div class="bp-skeleton bp-skeleton--line"></div>
+              <div class="bp-skeleton bp-skeleton--line mid"></div>
+            </div>
+            <div class="bp-content timeline-item__inner">
+              <div class="timeline-date">
+                <span class="mono-label">2020 – 2022</span>
+                <span class="timeline-type">EDUCATION</span>
+              </div>
+              <div class="timeline-body">
+                <h3 class="timeline-role">Higher Secondary Education</h3>
+                <span class="timeline-org">ANJUMAN</span>
+                <p class="timeline-desc">
+                  Completed higher secondary education, developing analytical problem-solving and computing fundamentals prior to undergraduate studies.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Contact & Footer Section -->
+    <footer id="contact" class="section contact-section" data-section="contact">
+      <div class="container">
+        <div class="bp-node section-head" data-blueprint data-bp-label="HEADER // 04-CONTACT">
+          <div class="bp-wireframe" aria-hidden="true">
+            <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+            <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+            <span class="bp-tag">◇ Footer / Contact-Hero</span>
+            <div class="bp-skeleton bp-skeleton--pill"></div>
+            <div class="bp-skeleton bp-skeleton--h1 short"></div>
+          </div>
+          <div class="bp-content">
+            <span class="mono-section-tag">04 / CONTACT</span>
+            <h2 class="section-title">Let's build<br /><span class="text-orange">something secure.</span></h2>
+            <p class="section-intro contact-intro">
+              Software developer with a focus on cybersecurity, application security, and digital forensics. Open to software development and entry-level cybersecurity roles across Dubai and the UAE.
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <a href="mailto:natherfaahim26@gmail.com" class="bp-node contact-card" data-blueprint data-bp-label="LINK // 01-EMAIL">
+            <div class="bp-wireframe" aria-hidden="true">
+              <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+              <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+              <span class="bp-tag">◇ Channel / Email</span>
+              <div class="bp-skeleton bp-skeleton--line"></div>
+            </div>
+            <div class="bp-content contact-card__inner">
+              <div class="contact-top">
+                <span class="mono-num">01 / EMAIL</span>
+                <span class="contact-arrow" aria-hidden="true">↗</span>
+              </div>
+              <p class="contact-val">natherfaahim26@gmail.com</p>
+              <span class="mono-label">SEND EMAIL ↗</span>
+            </div>
+          </a>
+
+          <a href="tel:+9710547633212" class="bp-node contact-card" data-blueprint data-bp-label="LINK // 02-PHONE">
+            <div class="bp-wireframe" aria-hidden="true">
+              <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+              <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+              <span class="bp-tag">◇ Channel / Phone</span>
+              <div class="bp-skeleton bp-skeleton--line"></div>
+            </div>
+            <div class="bp-content contact-card__inner">
+              <div class="contact-top">
+                <span class="mono-num">02 / PHONE</span>
+                <span class="contact-arrow" aria-hidden="true">↗</span>
+              </div>
+              <p class="contact-val">+971 0547633212</p>
+              <span class="mono-label">CALL DIRECTLY ↗</span>
+            </div>
+          </a>
+
+          <a href="https://github.com/Nather-faa" target="_blank" rel="noopener noreferrer" class="bp-node contact-card" data-blueprint data-bp-label="LINK // 03-GITHUB">
+            <div class="bp-wireframe" aria-hidden="true">
+              <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+              <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+              <span class="bp-tag">◇ Channel / GitHub</span>
+              <div class="bp-skeleton bp-skeleton--line"></div>
+            </div>
+            <div class="bp-content contact-card__inner">
+              <div class="contact-top">
+                <span class="mono-num">03 / GITHUB</span>
+                <span class="contact-arrow" aria-hidden="true">↗</span>
+              </div>
+              <p class="contact-val">github.com/Nather-faa</p>
+              <span class="mono-label">VIEW PROJECTS ↗</span>
+            </div>
+          </a>
+
+          <a href="https://www.linkedin.com/in/nather-faahim-163631288" target="_blank" rel="noopener noreferrer" class="bp-node contact-card" data-blueprint data-bp-label="LINK // 04-LINKEDIN">
+            <div class="bp-wireframe" aria-hidden="true">
+              <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+              <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+              <span class="bp-tag">◇ Channel / LinkedIn</span>
+              <div class="bp-skeleton bp-skeleton--line"></div>
+            </div>
+            <div class="bp-content contact-card__inner">
+              <div class="contact-top">
+                <span class="mono-num">04 / LINKEDIN</span>
+                <span class="contact-arrow" aria-hidden="true">↗</span>
+              </div>
+              <p class="contact-val">Nather Faahim T</p>
+              <span class="mono-label">CONNECT ↗</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Career Profile / Resume Banner -->
+        <div class="bp-node resume-banner" data-blueprint data-bp-label="BANNER // RESUME-PDF">
+          <div class="bp-wireframe" aria-hidden="true">
+            <span class="bp-handle tl"></span><span class="bp-handle tr"></span>
+            <span class="bp-handle bl"></span><span class="bp-handle br"></span>
+            <span class="bp-tag">◇ Frame / Resume-CTA</span>
+            <div class="bp-skeleton bp-skeleton--line mid"></div>
+          </div>
+          <div class="bp-content resume-banner__inner">
+            <div>
+              <span class="mono-num">// CAREER PROFILE</span>
+              <h3 class="resume-title">Explore My Full Resume</h3>
+              <p class="resume-sub">Experience, technical skills, education, and project architecture.</p>
+            </div>
+            <a href="./assets/resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-orange">
+              <span>Download Resume</span>
+              <span class="btn-arrow" aria-hidden="true">↓</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>LOCATION // MIRDIF, DUBAI, UAE</span>
+          <button type="button" class="replay-btn" id="replayBtn">↻ Replay Blueprint Reveal</button>
+          <span>© <span id="yearNow">2026</span> · T. NATHER FAAHIM</span>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Interactive Case Study Modal -->
+  <div class="case-modal" id="caseModal" role="dialog" aria-modal="true" aria-labelledby="caseModalTitle" hidden>
+    <div class="case-modal__backdrop" data-close-modal></div>
+    <div class="case-modal__panel">
+      <div class="case-modal__header">
+        <span class="mono-num" id="caseModalMeta">01 // CASE STUDY</span>
+        <button type="button" class="case-modal__close" id="closeModalBtn" aria-label="Close case study">✕</button>
+      </div>
+      <h3 class="case-modal__title" id="caseModalTitle">Project Title</h3>
+      <p class="case-modal__category mono-cat" id="caseModalCategory">CATEGORY</p>
+      <p class="case-modal__desc" id="caseModalDesc"></p>
+
+      <div class="case-modal__metrics" id="caseModalMetrics"></div>
+      <div class="case-modal__tags project-tags" id="caseModalTags"></div>
+
+      <div class="case-modal__actions">
+        <a href="https://github.com/Nather-faa" target="_blank" rel="noopener noreferrer" class="btn btn-orange" id="caseModalGithub">
+          <span>View on GitHub</span>
+          <span class="btn-arrow" aria-hidden="true">↗</span>
+        </a>
+        <button type="button" class="btn btn-outline" data-close-modal>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
